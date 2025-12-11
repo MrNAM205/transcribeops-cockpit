@@ -1,0 +1,5 @@
+{
+  "name": "TranscribeOps Cockpit",
+  "description": "A turnkey media analysis interface for video/audio transcription using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
